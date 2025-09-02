@@ -1,0 +1,11 @@
+body {
+    background: -webkit-gradient(linear, left top, right top, from(#1e5799), to(#2989d8));
+}
+h1 {
+    color: transparent;
+    background: url("natureza.jpg") repeat;
+    -webkit-background-clip: text; /* O valor TEXT indica que a imagem ficará de fundo no texto*/
+    -webkit-text-stroke-width: 1px; /* Define a largura das bordas do texto*/
+    -webkit-text-stroke-color: white; /*Define a cor da borda das letras*/
+    font-size: 5em;
+}

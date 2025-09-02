@@ -1,0 +1,17 @@
+body {
+    background-color: #363636;
+    background-image: url("leao.jpg");
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: top right;
+    
+    /*
+    É POSSIVEL ABREVIAR OS CÓDIGOS BACKGROUND INSERINDO OS DADOS EM UM ÚNICO CAMPO
+    POR EXEMPLO:
+    background: #FFCC66 url("leao.jpg") no-repeat scroll top right;
+    */
+}
+h1 {
+    color: #0000FF;
+    background-color: #dbaf34;
+}

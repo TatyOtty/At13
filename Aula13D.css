@@ -1,0 +1,7 @@
+body {
+    background: url("natureza.jpg") no-repeat;
+    -webkit-background-size: cover; /* PODE SER TAMBÉM (-webkit-background-size:750px 500px)*/
+}
+h1 {
+    background-color: white;
+}
